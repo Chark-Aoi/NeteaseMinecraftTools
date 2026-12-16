@@ -1,0 +1,31 @@
+{
+  "name": "dsh-mcwiki-mcp",
+  "version": "0.3.1",
+  "description": "中文 Minecraft Wiki 的三层 MCP 查询服务：搜索来源 / 打开条目 / 条目内精确查找",
+  "type": "module",
+  "main": "lib/server.js",
+  "bin": {
+    "mcwiki-mcp": "lib/server.js"
+  },
+  "scripts": {
+    "test": "node test/text.test.mjs",
+    "smoke": "node smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Chark-Aoi",
+  "homepage": "https://github.com/Chark-Aoi/NeteaseMinecraftTools#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chark-Aoi/NeteaseMinecraftTools.git",
+    "directory": "mcwiki-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/Chark-Aoi/NeteaseMinecraftTools/issues"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

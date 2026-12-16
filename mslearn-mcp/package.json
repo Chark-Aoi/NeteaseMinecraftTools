@@ -1,0 +1,30 @@
+{
+  "name": "mslearn-mcp",
+  "version": "0.1.0",
+  "description": "Microsoft Learn Minecraft Bedrock Creator docs MCP server with realtime ETag cache",
+  "type": "module",
+  "main": "lib/server.js",
+  "bin": {
+    "mslearn-mcp": "lib/server.js"
+  },
+  "scripts": {
+    "start": "node lib/server.js",
+    "sync": "node lib/cli.js sync",
+    "status": "node lib/cli.js status",
+    "test": "node --test test/doc.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Chark-Aoi",
+  "homepage": "https://github.com/Chark-Aoi/NeteaseMinecraftTools#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chark-Aoi/NeteaseMinecraftTools.git",
+    "directory": "mslearn-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/Chark-Aoi/NeteaseMinecraftTools/issues"
+  }
+}

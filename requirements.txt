@@ -1,0 +1,24 @@
+# Minecraft ModSDK 工具工作区 —— Python 依赖聚合
+# 在仓库根执行：
+#   .venv/Scripts/python.exe -m pip install -r requirements.txt
+#   或 python -m pip install -r requirements.txt
+# Node 依赖（cheerio）不在本文件，见 README。
+#
+# MCP 后端：docs-gateway（官方 ModSDK 后端 / modsdk-facade）、mcdk-mcp-tracy、ModPC-MCP-Tool
+mcp[cli]>=1.2,<2
+pydantic>=2.0.0
+httpx>=0.25.0
+aiofiles>=23.0.0
+python-dotenv>=1.0.0
+starlette>=0.36.0
+uvicorn>=0.27.0
+
+# 本地工具：uvtool、pxkit、shaderlab
+numpy
+Pillow>=9
+moderngl
+PyGLM
+pcpp
+
+# QuMod 拉取工具（editable 安装；构建需要 setuptools>=68，由 pip 自动处理）
+-e ./qumod-fetch

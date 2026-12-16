@@ -1,0 +1,20 @@
+uniform vec2 VIEWPORT_SIZE;
+
+// 两个 6 位坐标打进一个 float（0..4095），再拆回来。
+// fp16 能精确表示的整数上限是 2048，所以一半的格子会拆错 —— 这就是 mediump 的代价。
+// 变量不能叫 packed，那是布局限定符关键字（layout(packed)）。
+void main() {
+    vec2 uv = gl_FragCoord.xy / VIEWPORT_SIZE;
+    float a = floor(uv.x * 64.0);
+    float b = floor(uv.y * 64.0);
+
+    float pval = MED(a * 64.0 + b);   // 0 .. 4095
+
+    float b2 = mod(pval, 64.0);
+    float a2 = floor(pval / 64.0);   // 除以 2 的幂是精确的，不需要四舍五入
+
+    float d = abs(a2 - a) + abs(b2 - b);
+    vec3 ok  = vec3(0.15, 0.80, 0.35);
+    vec3 bad = vec3(0.95, 0.20, 0.15);
+    _fragColor = vec4(d < 0.5 ? ok : bad, 1.0);
+}

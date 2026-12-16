@@ -1,0 +1,29 @@
+{
+  "name": "docs-gateway",
+  "version": "0.1.0",
+  "description": "统一文档网关 MCP：社区(mcdk)/网易/微软/wiki 四个来源各一个命令式工具",
+  "type": "module",
+  "main": "lib/server.js",
+  "bin": {
+    "docs-gateway": "lib/server.js"
+  },
+  "scripts": {
+    "start": "node lib/server.js",
+    "test": "node --test test/args.test.mjs test/sources.test.mjs",
+    "smoke": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Chark-Aoi",
+  "homepage": "https://github.com/Chark-Aoi/NeteaseMinecraftTools#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chark-Aoi/NeteaseMinecraftTools.git",
+    "directory": "docs-gateway"
+  },
+  "bugs": {
+    "url": "https://github.com/Chark-Aoi/NeteaseMinecraftTools/issues"
+  }
+}

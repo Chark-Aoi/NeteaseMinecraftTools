@@ -1,0 +1,15 @@
+[submodule "qu_mod_libs"]
+	path = qu_mod_libs
+	url = https://github.com/GitHub-Zero123/QuModLibs.git
+[submodule "mcdk-mcp-tracy"]
+	path = mcdk-mcp-tracy
+	url = https://github.com/lovelyXiaoQi/mcdk-mcp-tracy.git
+[submodule "refs/arrisFarmersDelight"]
+	path = refs/arrisFarmersDelight
+	url = https://github.com/ArrisTeam/arrisFarmersDelight.git
+[submodule "refs/netease-recipe-viewer"]
+	path = refs/netease-recipe-viewer
+	url = https://github.com/Nothing-cell-bit/netease-recipe-viewer.git
+[submodule "refs/neteaseOpenTrackingTrail"]
+	path = refs/neteaseOpenTrackingTrail
+	url = https://github.com/ArrisTeam/neteaseOpenTrackingTrail.git

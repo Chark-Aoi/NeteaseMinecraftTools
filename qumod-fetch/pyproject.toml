@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qumod-fetch"
+version = "0.1.0"
+description = "QuMod 拉取工具：从 gitee/github 克隆 QuModLibs 并放进行为包脚本目录"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "bili_zero123" }]
+
+[project.scripts]
+qumod = "qumod_fetch.cli:main"
+
+[tool.setuptools]
+packages = ["qumod_fetch"]

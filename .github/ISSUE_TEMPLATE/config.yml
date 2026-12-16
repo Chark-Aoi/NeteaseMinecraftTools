@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题
+    url: https://github.com/Chark-Aoi/NeteaseMinecraftTools/security/policy
+    about: 请勿用公开 Issue 报告漏洞，见 SECURITY.md
+  - name: 第三方上游问题
+    url: https://github.com/Chark-Aoi/NeteaseMinecraftTools/blob/main/THIRD_PARTY_NOTICES.md
+    about: modsdk_mcp_server / mcdk-assistant / qu_mod_libs 等上游问题请报给各自仓库

@@ -1,0 +1,33 @@
+# created by virtualenv automatically
+# 保留 virtualenv 的默认排除；仅放行 ModSDK 补全库（官方 mc-netease-sdk 3.10.0.81573），
+# 其余依赖（pip / setuptools / wheel 等）仍不入库。许可见 THIRD_PARTY_NOTICES.md。
+*
+!.gitignore
+!Lib/
+Lib/*
+!Lib/site-packages/
+Lib/site-packages/*
+!Lib/site-packages/MC/
+!Lib/site-packages/MC/**
+!Lib/site-packages/Meta/
+!Lib/site-packages/Meta/**
+!Lib/site-packages/Preset/
+!Lib/site-packages/Preset/**
+!Lib/site-packages/apolloCommon/
+!Lib/site-packages/apolloCommon/**
+!Lib/site-packages/lobby/
+!Lib/site-packages/lobby/**
+!Lib/site-packages/lobbyGame/
+!Lib/site-packages/lobbyGame/**
+!Lib/site-packages/master/
+!Lib/site-packages/master/**
+!Lib/site-packages/mod/
+!Lib/site-packages/mod/**
+!Lib/site-packages/service/
+!Lib/site-packages/service/**
+!Lib/site-packages/mod_log.py
+!Lib/site-packages/mc_netease_sdk-3.10.0.81573.dist-info/
+!Lib/site-packages/mc_netease_sdk-3.10.0.81573.dist-info/**
+__pycache__/
+*.pyc
+*.pyo

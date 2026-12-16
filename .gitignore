@@ -1,0 +1,75 @@
+# 环境与大块本地依赖（不入库）
+# 两个虚拟环境整体排除，只放行其中的 ModSDK 补全库：
+#   .venv/Lib/site-packages/   -> mc-netease-sdk-nyrev 3.10.0.81447（社区修订版）
+#   .venv27/Lib/site-packages/ -> mc-netease-sdk 3.10.0.81573（官方版）
+# 其余依赖（pip/setuptools/mcp 等）仍不入库。许可与来源见 THIRD_PARTY_NOTICES.md。
+.venv/*
+!.venv/Lib/
+.venv/Lib/*
+!.venv/Lib/site-packages/
+.venv/Lib/site-packages/*
+!.venv/Lib/site-packages/apolloCommon/
+!.venv/Lib/site-packages/lobby/
+!.venv/Lib/site-packages/lobbyGame/
+!.venv/Lib/site-packages/master/
+!.venv/Lib/site-packages/mod/
+!.venv/Lib/site-packages/service/
+!.venv/Lib/site-packages/mod_log.py
+!.venv/Lib/site-packages/mc_netease_sdk_nyrev-3.10.0.81447.dist-info/
+.venv27/*
+!.venv27/Lib/
+.venv27/Lib/*
+!.venv27/Lib/site-packages/
+.venv27/Lib/site-packages/*
+!.venv27/Lib/site-packages/MC/
+!.venv27/Lib/site-packages/Meta/
+!.venv27/Lib/site-packages/Preset/
+!.venv27/Lib/site-packages/apolloCommon/
+!.venv27/Lib/site-packages/lobby/
+!.venv27/Lib/site-packages/lobbyGame/
+!.venv27/Lib/site-packages/master/
+!.venv27/Lib/site-packages/mod/
+!.venv27/Lib/site-packages/service/
+!.venv27/Lib/site-packages/mod_log.py
+!.venv27/Lib/site-packages/mc_netease_sdk-3.10.0.81573.dist-info/
+modsdk_mcp_server/
+mcdk-assistant/
+
+# 只读参考：仅 pngquant（GPL-3.0+ 二进制，不分发）
+# 其余 refs/* 已是 submodule，见 .gitmodules
+refs/pngquant/
+
+# 临时资源与旧备份
+_stage/
+_gitbackup/
+
+# 上游项目未声明许可证，只留本地
+ModPC-MCP-Tool/
+
+# 文档后端同步缓存（含第三方正文，抓取后不要提交）
+mcdevdocs-mcp/data/
+mslearn-mcp/data/
+mcdk-cn-bridge/cache/
+
+# 工具生成的图与中间产物
+tools/uvtool/out/
+tools/shaderlab/out/
+tools/shaderlab/_depth/
+tools/shaderlab/_depth_corner/
+
+# 通用产物与本地配置
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+node_modules/
+tmp_*.json
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# 本机环境备份
+docs/python27-registry-backup.reg
