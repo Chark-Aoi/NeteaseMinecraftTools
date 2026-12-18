@@ -8,7 +8,7 @@
 
 - `CONTRIBUTING.md`、`SECURITY.md`、`CHANGELOG.md` 与 `.github/` 下的 Issue / PR 模板。
 - `tools/check_deps.py`：仓库自检脚本，检查 requirements 解析、README 内链、占位符残留、submodule 初始化状态。
-- `docs/completion-diff/`：三份 SDK 比对报告的正式归档（`sdk-diff.md`、`docs-coverage.md`、`undocumented-apis.md`）与生成脚本 `inventory.py`。
+- `docs/completion-diff/`：三份 SDK 比对报告的正式归档（`sdk-diff.md`、`docs-coverage.md`、`undocumented-apis.md`）与生成脚本 `inventory.py`。（三份报告与脚本已于 2026-12-18 删除，仅保留 `whitelisted-apis.md`）
 - 把两个 ModSDK 补全库随仓库入库：`.venv/Lib/site-packages/` 下的 `mc-netease-sdk-nyrev` 3.10.0.81447 与 `.venv27/Lib/site-packages/` 下的 `mc-netease-sdk` 3.10.0.81573（各带 `dist-info` 元数据与许可）；虚拟环境的其余内容仍排除，`.venv27/.gitignore` 改为只放行这两个包。
 
 ### Changed

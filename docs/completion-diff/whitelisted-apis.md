@@ -2,10 +2,10 @@
 
 > **来源与口径**
 >
-> - 候选集：`docs/completion-diff/undocumented-apis.md` 的 200 个可调用项（社区补全库 `mc-netease-sdk-nyrev` 3.10.0.81447 与官方文档的差集）。
+> - 候选集：社区补全库 `mc-netease-sdk-nyrev` 3.10.0.81447 与官方文档差集中的 200 个可调用项（该差集报告已于 2026-12-18 删除）。
 > - 白名单：`modsdk_mcp_server/docs/审核与下架/Python模块白名单.md`（官网同步，456 个唯一模块）。送审编译会拦截不在表内的模块导入，故只保留模块名在表内的接口。
 > - 运行期形参：游戏内反射得到（`func_code.co_varnames`），用于校对补全库的 stub 签名。
-> - `modsdk_mcp_server/` 不随本仓库分发；两个补全库随仓库保留在 `.venv/` 与 `.venv27/` 的 `Lib/site-packages/` 下。本文只列符号与签名。客户端 6 条原生界面扩展接口的详细说明与示例见 [原生界面扩展API](../原生界面扩展API.md)；通用 8 条数学补充接口见 [数学补充API](../数学补充API.md)；服务端 1 条 `CustomGoal` 运行期参数刷新接口见 [CustomGoal运行期参数刷新](../CustomGoal运行期参数刷新.md)。探究这些隐藏接口的方法见 [探究引擎隐藏接口的方法](../探究引擎隐藏接口的方法.md)。
+> - `modsdk_mcp_server/` 不随本仓库分发；两个补全库随仓库保留在 `.venv/` 与 `.venv27/` 的 `Lib/site-packages/` 下。本文只列符号与签名。客户端 6 条原生界面扩展接口的详细说明与示例见 [原生界面扩展API](../原生界面扩展API.md)；通用 8 条数学补充接口见 [数学补充API](../数学补充API.md)；服务端 1 条 `CustomGoal` 运行期参数刷新接口见 [CustomGoal运行期参数刷新](../CustomGoal运行期参数刷新.md)。探究方法已于 2026-12-18 删除，[该页](../探究引擎隐藏接口的方法.md)只保留劝告。
 
 ## 摘要
 
